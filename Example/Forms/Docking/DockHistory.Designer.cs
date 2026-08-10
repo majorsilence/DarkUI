@@ -1,4 +1,4 @@
-﻿using DarkUI.Config;
+using DarkUI.Config;
 using DarkUI.Controls;
 using DarkUI.Docking;
 
@@ -37,7 +37,7 @@ namespace Example
             // 
             // lstHistory
             // 
-            this.lstHistory.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lstHistory.Dock = Majorsilence.Forms.DockStyle.Fill;
             this.lstHistory.Location = new System.Drawing.Point(0, 25);
             this.lstHistory.Name = "lstHistory";
             this.lstHistory.Size = new System.Drawing.Size(280, 425);
@@ -47,11 +47,11 @@ namespace Example
             // DockHistory
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.lstHistory);
             this.DefaultDockArea = DarkUI.Docking.DarkDockArea.Right;
             this.DockText = "History";
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = global::Example.Icons.RefactoringLog_12810;
             this.Name = "DockHistory";
             this.SerializationKey = "DockHistory";

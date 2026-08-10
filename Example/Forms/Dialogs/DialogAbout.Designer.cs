@@ -1,4 +1,4 @@
-﻿using DarkUI.Controls;
+using DarkUI.Controls;
 
 namespace Example
 {
@@ -30,8 +30,8 @@ namespace Example
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DialogAbout));
-            this.pnlMain = new System.Windows.Forms.Panel();
+            Majorsilence.Forms.ComponentResourceManager resources = new Majorsilence.Forms.ComponentResourceManager(typeof(DialogAbout));
+            this.pnlMain = new Majorsilence.Forms.Panel();
             this.lblVersion = new DarkLabel();
             this.darkLabel3 = new DarkLabel();
             this.darkLabel2 = new DarkLabel();
@@ -47,29 +47,29 @@ namespace Example
             this.pnlMain.Controls.Add(this.darkLabel2);
             this.pnlMain.Controls.Add(this.darkLabel1);
             this.pnlMain.Controls.Add(this.lblHeader);
-            this.pnlMain.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlMain.Dock = Majorsilence.Forms.DockStyle.Fill;
             this.pnlMain.Location = new System.Drawing.Point(0, 0);
             this.pnlMain.Name = "pnlMain";
-            this.pnlMain.Padding = new System.Windows.Forms.Padding(15, 15, 15, 5);
+            this.pnlMain.Padding = new Majorsilence.Forms.Padding(15, 15, 15, 5);
             this.pnlMain.Size = new System.Drawing.Size(343, 229);
             this.pnlMain.TabIndex = 2;
             // 
             // lblVersion
             // 
-            this.lblVersion.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblVersion.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblVersion.Dock = Majorsilence.Forms.DockStyle.Top;
+            this.lblVersion.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 12F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblVersion.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.lblVersion.Location = new System.Drawing.Point(15, 192);
             this.lblVersion.Name = "lblVersion";
             this.lblVersion.Size = new System.Drawing.Size(313, 36);
             this.lblVersion.TabIndex = 7;
             this.lblVersion.Text = "Version: [version]";
-            this.lblVersion.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.lblVersion.TextAlign = Majorsilence.Forms.ContentAlignment.BottomCenter;
             // 
             // darkLabel3
             // 
-            this.darkLabel3.Dock = System.Windows.Forms.DockStyle.Top;
-            this.darkLabel3.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.darkLabel3.Dock = Majorsilence.Forms.DockStyle.Top;
+            this.darkLabel3.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 6.75F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.darkLabel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.darkLabel3.Location = new System.Drawing.Point(15, 152);
             this.darkLabel3.Name = "darkLabel3";
@@ -78,12 +78,12 @@ namespace Example
             this.darkLabel3.Text = "(Also with a hardcoded dark theme because I totally could not figure out a clean " +
     "way to have application-wide theme settings... so, you know, if you\'ve got an id" +
     "ea, pull request me.)\r\n";
-            this.darkLabel3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.darkLabel3.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleCenter;
             // 
             // darkLabel2
             // 
-            this.darkLabel2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.darkLabel2.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.darkLabel2.Dock = Majorsilence.Forms.DockStyle.Top;
+            this.darkLabel2.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 8.25F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.darkLabel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.darkLabel2.Location = new System.Drawing.Point(15, 101);
             this.darkLabel2.Name = "darkLabel2";
@@ -91,44 +91,44 @@ namespace Example
             this.darkLabel2.TabIndex = 5;
             this.darkLabel2.Text = "Created because of all the little annoyances and issues with the default .NET con" +
     "trol library.";
-            this.darkLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.darkLabel2.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleCenter;
             // 
             // darkLabel1
             // 
-            this.darkLabel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.darkLabel1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.darkLabel1.Dock = Majorsilence.Forms.DockStyle.Top;
+            this.darkLabel1.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 12F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.darkLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.darkLabel1.Location = new System.Drawing.Point(15, 47);
             this.darkLabel1.Name = "darkLabel1";
             this.darkLabel1.Size = new System.Drawing.Size(313, 54);
             this.darkLabel1.TabIndex = 4;
             this.darkLabel1.Text = "Dark themed control and docking library for .NET WinForms.";
-            this.darkLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.darkLabel1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleCenter;
             // 
             // lblHeader
             // 
-            this.lblHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblHeader.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHeader.Dock = Majorsilence.Forms.DockStyle.Top;
+            this.lblHeader.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 18F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblHeader.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.lblHeader.Location = new System.Drawing.Point(15, 15);
             this.lblHeader.Name = "lblHeader";
             this.lblHeader.Size = new System.Drawing.Size(313, 32);
             this.lblHeader.TabIndex = 3;
             this.lblHeader.Text = "Dark UI";
-            this.lblHeader.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lblHeader.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleCenter;
             // 
             // DialogAbout
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(343, 274);
             this.Controls.Add(this.pnlMain);
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Icon = ((Majorsilence.Forms.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "DialogAbout";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
             this.Text = "About Dark UI";
             this.Controls.SetChildIndex(this.pnlMain, 0);
             this.pnlMain.ResumeLayout(false);
@@ -138,7 +138,7 @@ namespace Example
 
         #endregion
 
-        private System.Windows.Forms.Panel pnlMain;
+        private Majorsilence.Forms.Panel pnlMain;
         private DarkLabel lblHeader;
         private DarkLabel darkLabel1;
         private DarkLabel darkLabel3;

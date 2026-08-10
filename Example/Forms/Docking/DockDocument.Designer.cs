@@ -1,4 +1,4 @@
-﻿namespace Example
+namespace Example
 {
     partial class DockDocument
     {
@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.txtDocument = new System.Windows.Forms.TextBox();
+            this.txtDocument = new Majorsilence.Forms.TextBox();
             this.cmbOptions = new DarkUI.Controls.DarkDropdownList();
             this.SuspendLayout();
             // 
             // txtDocument
             // 
             this.txtDocument.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(43)))), ((int)(((byte)(43)))), ((int)(((byte)(43)))));
-            this.txtDocument.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtDocument.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtDocument.BorderStyle = Majorsilence.Forms.BorderStyle.None;
+            this.txtDocument.Dock = Majorsilence.Forms.DockStyle.Fill;
             this.txtDocument.ForeColor = System.Drawing.Color.Gainsboro;
             this.txtDocument.Location = new System.Drawing.Point(0, 0);
             this.txtDocument.Multiline = true;
@@ -47,9 +47,9 @@
             // 
             // cmbOptions
             // 
-            this.cmbOptions.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.cmbOptions.DropdownDirection = System.Windows.Forms.ToolStripDropDownDirection.AboveRight;
-            this.cmbOptions.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbOptions.Anchor = ((Majorsilence.Forms.AnchorStyles)((Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left)));
+            this.cmbOptions.DropdownDirection = Majorsilence.Forms.ToolStripDropDownDirection.AboveRight;
+            this.cmbOptions.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 8.25F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbOptions.Location = new System.Drawing.Point(0, 158);
             this.cmbOptions.MaxHeight = 300;
             this.cmbOptions.Name = "cmbOptions";
@@ -61,10 +61,10 @@
             // DockDocument
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.cmbOptions);
             this.Controls.Add(this.txtDocument);
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "DockDocument";
             this.Size = new System.Drawing.Size(175, 173);
             this.ResumeLayout(false);
@@ -74,7 +74,7 @@
 
         #endregion
 
-        private System.Windows.Forms.TextBox txtDocument;
+        private Majorsilence.Forms.TextBox txtDocument;
         private DarkUI.Controls.DarkDropdownList cmbOptions;
     }
 }

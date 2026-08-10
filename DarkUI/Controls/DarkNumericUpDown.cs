@@ -1,10 +1,11 @@
-﻿using DarkUI.Config;
+using DarkUI.Config;
 using System;
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.Reflection;
 using System.Security;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace DarkUI.Controls
 {

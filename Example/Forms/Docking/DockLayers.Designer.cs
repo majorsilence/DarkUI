@@ -1,4 +1,4 @@
-﻿using DarkUI.Controls;
+using DarkUI.Controls;
 using DarkUI.Docking;
 
 namespace Example
@@ -37,7 +37,7 @@ namespace Example
             // 
             // lstLayers
             // 
-            this.lstLayers.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lstLayers.Dock = Majorsilence.Forms.DockStyle.Fill;
             this.lstLayers.HideScrollBars = false;
             this.lstLayers.Location = new System.Drawing.Point(0, 51);
             this.lstLayers.Name = "lstLayers";
@@ -48,7 +48,7 @@ namespace Example
             // 
             // cmbList
             // 
-            this.cmbList.Dock = System.Windows.Forms.DockStyle.Top;
+            this.cmbList.Dock = Majorsilence.Forms.DockStyle.Top;
             this.cmbList.Location = new System.Drawing.Point(0, 25);
             this.cmbList.Name = "cmbList";
             this.cmbList.ShowBorder = false;
@@ -59,12 +59,12 @@ namespace Example
             // DockLayers
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.lstLayers);
             this.Controls.Add(this.cmbList);
             this.DefaultDockArea = DarkUI.Docking.DarkDockArea.Right;
             this.DockText = "Layers";
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = global::Example.Icons.Collection_16xLG;
             this.Name = "DockLayers";
             this.SerializationKey = "DockLayers";

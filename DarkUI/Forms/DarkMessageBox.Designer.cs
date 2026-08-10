@@ -1,4 +1,4 @@
-﻿using DarkUI.Controls;
+using DarkUI.Controls;
 
 namespace DarkUI.Forms
 {
@@ -30,7 +30,7 @@ namespace DarkUI.Forms
         /// </summary>
         private void InitializeComponent()
         {
-            this.picIcon = new System.Windows.Forms.PictureBox();
+            this.picIcon = new Majorsilence.Forms.PictureBox();
             this.lblText = new DarkLabel();
             ((System.ComponentModel.ISupportInitialize)(this.picIcon)).BeginInit();
             this.SuspendLayout();
@@ -55,18 +55,18 @@ namespace DarkUI.Forms
             // DarkMessageBox
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(244, 86);
             this.Controls.Add(this.lblText);
             this.Controls.Add(this.picIcon);
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "DarkMessageBox";
             this.ShowIcon = false;
             this.ShowInTaskbar = false;
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
             this.Text = "Message box";
             this.Controls.SetChildIndex(this.picIcon, 0);
             this.Controls.SetChildIndex(this.lblText, 0);
@@ -77,7 +77,7 @@ namespace DarkUI.Forms
 
         #endregion
 
-        private System.Windows.Forms.PictureBox picIcon;
+        private Majorsilence.Forms.PictureBox picIcon;
         private DarkLabel lblText;
     }
 }

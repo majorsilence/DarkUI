@@ -1,4 +1,5 @@
-﻿using System.Drawing;
+using System.Drawing;
+using Majorsilence.Forms.Drawing;
 
 namespace DarkUI.Extensions
 {

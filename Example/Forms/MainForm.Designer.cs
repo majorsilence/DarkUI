@@ -1,4 +1,4 @@
-﻿using DarkUI.Controls;
+using DarkUI.Controls;
 using DarkUI.Docking;
 
 namespace Example
@@ -31,34 +31,34 @@ namespace Example
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
+            Majorsilence.Forms.ComponentResourceManager resources = new Majorsilence.Forms.ComponentResourceManager(typeof(MainForm));
             this.mnuMain = new DarkUI.Controls.DarkMenuStrip();
-            this.mnuFile = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuNewFile = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.mnuClose = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuView = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuDialog = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuTools = new System.Windows.Forms.ToolStripMenuItem();
-            this.checkableToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.checkableWithIconToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
-            this.checkedToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.checkedWithIconToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuWindow = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuProject = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuProperties = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuConsole = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuLayers = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuHistory = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuHelp = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuAbout = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuFile = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuNewFile = new Majorsilence.Forms.ToolStripMenuItem();
+            this.toolStripSeparator1 = new Majorsilence.Forms.ToolStripSeparator();
+            this.mnuClose = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuView = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuDialog = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuTools = new Majorsilence.Forms.ToolStripMenuItem();
+            this.checkableToolStripMenuItem = new Majorsilence.Forms.ToolStripMenuItem();
+            this.checkableWithIconToolStripMenuItem = new Majorsilence.Forms.ToolStripMenuItem();
+            this.toolStripSeparator2 = new Majorsilence.Forms.ToolStripSeparator();
+            this.checkedToolStripMenuItem = new Majorsilence.Forms.ToolStripMenuItem();
+            this.checkedWithIconToolStripMenuItem = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuWindow = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuProject = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuProperties = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuConsole = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuLayers = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuHistory = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuHelp = new Majorsilence.Forms.ToolStripMenuItem();
+            this.mnuAbout = new Majorsilence.Forms.ToolStripMenuItem();
             this.toolMain = new DarkUI.Controls.DarkToolStrip();
-            this.btnNewFile = new System.Windows.Forms.ToolStripButton();
+            this.btnNewFile = new Majorsilence.Forms.ToolStripButton();
             this.stripMain = new DarkUI.Controls.DarkStatusStrip();
-            this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
-            this.toolStripStatusLabel6 = new System.Windows.Forms.ToolStripStatusLabel();
-            this.toolStripStatusLabel5 = new System.Windows.Forms.ToolStripStatusLabel();
+            this.toolStripStatusLabel1 = new Majorsilence.Forms.ToolStripStatusLabel();
+            this.toolStripStatusLabel6 = new Majorsilence.Forms.ToolStripStatusLabel();
+            this.toolStripStatusLabel5 = new Majorsilence.Forms.ToolStripStatusLabel();
             this.DockPanel = new DarkUI.Docking.DarkDockPanel();
             this.darkSeparator1 = new DarkUI.Controls.DarkSeparator();
             this.mnuMain.SuspendLayout();
@@ -70,7 +70,7 @@ namespace Example
             // 
             this.mnuMain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(63)))), ((int)(((byte)(65)))));
             this.mnuMain.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
-            this.mnuMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuMain.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.mnuFile,
             this.mnuView,
             this.mnuTools,
@@ -78,14 +78,14 @@ namespace Example
             this.mnuHelp});
             this.mnuMain.Location = new System.Drawing.Point(0, 0);
             this.mnuMain.Name = "mnuMain";
-            this.mnuMain.Padding = new System.Windows.Forms.Padding(3, 2, 0, 2);
+            this.mnuMain.Padding = new Majorsilence.Forms.Padding(3, 2, 0, 2);
             this.mnuMain.Size = new System.Drawing.Size(944, 24);
             this.mnuMain.TabIndex = 0;
             this.mnuMain.Text = "darkMenuStrip1";
             // 
             // mnuFile
             // 
-            this.mnuFile.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuFile.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.mnuNewFile,
             this.toolStripSeparator1,
             this.mnuClose});
@@ -99,14 +99,14 @@ namespace Example
             this.mnuNewFile.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.mnuNewFile.Image = global::Example.Icons.NewFile_6276;
             this.mnuNewFile.Name = "mnuNewFile";
-            this.mnuNewFile.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.N)));
+            this.mnuNewFile.ShortcutKeys = ((Majorsilence.Forms.Keys)((Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.N)));
             this.mnuNewFile.Size = new System.Drawing.Size(160, 22);
             this.mnuNewFile.Text = "&New file";
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
-            this.toolStripSeparator1.Margin = new System.Windows.Forms.Padding(0, 0, 0, 1);
+            this.toolStripSeparator1.Margin = new Majorsilence.Forms.Padding(0, 0, 0, 1);
             this.toolStripSeparator1.Name = "toolStripSeparator1";
             this.toolStripSeparator1.Size = new System.Drawing.Size(157, 6);
             // 
@@ -115,13 +115,13 @@ namespace Example
             this.mnuClose.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.mnuClose.Image = global::Example.Icons.Close_16xLG;
             this.mnuClose.Name = "mnuClose";
-            this.mnuClose.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Alt | System.Windows.Forms.Keys.F4)));
+            this.mnuClose.ShortcutKeys = ((Majorsilence.Forms.Keys)((Majorsilence.Forms.Keys.Alt | Majorsilence.Forms.Keys.F4)));
             this.mnuClose.Size = new System.Drawing.Size(160, 22);
             this.mnuClose.Text = "&Close";
             // 
             // mnuView
             // 
-            this.mnuView.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuView.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.mnuDialog});
             this.mnuView.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.mnuView.Name = "mnuView";
@@ -138,7 +138,7 @@ namespace Example
             // 
             // mnuTools
             // 
-            this.mnuTools.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuTools.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.checkableToolStripMenuItem,
             this.checkableWithIconToolStripMenuItem,
             this.toolStripSeparator2,
@@ -169,14 +169,14 @@ namespace Example
             // toolStripSeparator2
             // 
             this.toolStripSeparator2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
-            this.toolStripSeparator2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 1);
+            this.toolStripSeparator2.Margin = new Majorsilence.Forms.Padding(0, 0, 0, 1);
             this.toolStripSeparator2.Name = "toolStripSeparator2";
             this.toolStripSeparator2.Size = new System.Drawing.Size(178, 6);
             // 
             // checkedToolStripMenuItem
             // 
             this.checkedToolStripMenuItem.Checked = true;
-            this.checkedToolStripMenuItem.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.checkedToolStripMenuItem.CheckState = Majorsilence.Forms.CheckState.Checked;
             this.checkedToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.checkedToolStripMenuItem.Name = "checkedToolStripMenuItem";
             this.checkedToolStripMenuItem.Size = new System.Drawing.Size(181, 22);
@@ -185,7 +185,7 @@ namespace Example
             // checkedWithIconToolStripMenuItem
             // 
             this.checkedWithIconToolStripMenuItem.Checked = true;
-            this.checkedWithIconToolStripMenuItem.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.checkedWithIconToolStripMenuItem.CheckState = Majorsilence.Forms.CheckState.Checked;
             this.checkedWithIconToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.checkedWithIconToolStripMenuItem.Image = global::Example.Icons.properties_16xLG;
             this.checkedWithIconToolStripMenuItem.Name = "checkedWithIconToolStripMenuItem";
@@ -194,7 +194,7 @@ namespace Example
             // 
             // mnuWindow
             // 
-            this.mnuWindow.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuWindow.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.mnuProject,
             this.mnuProperties,
             this.mnuConsole,
@@ -240,14 +240,14 @@ namespace Example
             // mnuHistory
             // 
             this.mnuHistory.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
-            this.mnuHistory.Image = ((System.Drawing.Image)(resources.GetObject("mnuHistory.Image")));
+            this.mnuHistory.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("mnuHistory.Image")));
             this.mnuHistory.Name = "mnuHistory";
             this.mnuHistory.Size = new System.Drawing.Size(156, 22);
             this.mnuHistory.Text = "&History";
             // 
             // mnuHelp
             // 
-            this.mnuHelp.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuHelp.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.mnuAbout});
             this.mnuHelp.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.mnuHelp.Name = "mnuHelp";
@@ -267,12 +267,12 @@ namespace Example
             this.toolMain.AutoSize = false;
             this.toolMain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(63)))), ((int)(((byte)(65)))));
             this.toolMain.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
-            this.toolMain.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
-            this.toolMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolMain.GripStyle = Majorsilence.Forms.ToolStripGripStyle.Hidden;
+            this.toolMain.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.btnNewFile});
             this.toolMain.Location = new System.Drawing.Point(0, 26);
             this.toolMain.Name = "toolMain";
-            this.toolMain.Padding = new System.Windows.Forms.Padding(5, 0, 1, 0);
+            this.toolMain.Padding = new Majorsilence.Forms.Padding(5, 0, 1, 0);
             this.toolMain.Size = new System.Drawing.Size(944, 28);
             this.toolMain.TabIndex = 1;
             this.toolMain.Text = "darkToolStrip1";
@@ -280,7 +280,7 @@ namespace Example
             // btnNewFile
             // 
             this.btnNewFile.AutoSize = false;
-            this.btnNewFile.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.btnNewFile.DisplayStyle = Majorsilence.Forms.ToolStripItemDisplayStyle.Image;
             this.btnNewFile.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
             this.btnNewFile.Image = global::Example.Icons.NewFile_6276;
             this.btnNewFile.ImageTransparentColor = System.Drawing.Color.Magenta;
@@ -293,13 +293,13 @@ namespace Example
             this.stripMain.AutoSize = false;
             this.stripMain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(63)))), ((int)(((byte)(65)))));
             this.stripMain.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
-            this.stripMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.stripMain.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             this.toolStripStatusLabel1,
             this.toolStripStatusLabel6,
             this.toolStripStatusLabel5});
             this.stripMain.Location = new System.Drawing.Point(0, 618);
             this.stripMain.Name = "stripMain";
-            this.stripMain.Padding = new System.Windows.Forms.Padding(0, 5, 0, 3);
+            this.stripMain.Padding = new Majorsilence.Forms.Padding(0, 5, 0, 3);
             this.stripMain.Size = new System.Drawing.Size(944, 24);
             this.stripMain.SizingGrip = false;
             this.stripMain.TabIndex = 2;
@@ -308,32 +308,32 @@ namespace Example
             // toolStripStatusLabel1
             // 
             this.toolStripStatusLabel1.AutoSize = false;
-            this.toolStripStatusLabel1.Margin = new System.Windows.Forms.Padding(1, 0, 50, 0);
+            this.toolStripStatusLabel1.Margin = new Majorsilence.Forms.Padding(1, 0, 50, 0);
             this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
             this.toolStripStatusLabel1.Size = new System.Drawing.Size(39, 16);
             this.toolStripStatusLabel1.Text = "Ready";
-            this.toolStripStatusLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.toolStripStatusLabel1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // toolStripStatusLabel6
             // 
-            this.toolStripStatusLabel6.Margin = new System.Windows.Forms.Padding(0, 0, 50, 2);
+            this.toolStripStatusLabel6.Margin = new Majorsilence.Forms.Padding(0, 0, 50, 2);
             this.toolStripStatusLabel6.Name = "toolStripStatusLabel6";
             this.toolStripStatusLabel6.Size = new System.Drawing.Size(757, 14);
             this.toolStripStatusLabel6.Spring = true;
-            this.toolStripStatusLabel6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.toolStripStatusLabel6.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // toolStripStatusLabel5
             // 
-            this.toolStripStatusLabel5.Margin = new System.Windows.Forms.Padding(0, 0, 1, 0);
+            this.toolStripStatusLabel5.Margin = new Majorsilence.Forms.Padding(0, 0, 1, 0);
             this.toolStripStatusLabel5.Name = "toolStripStatusLabel5";
             this.toolStripStatusLabel5.Size = new System.Drawing.Size(46, 16);
             this.toolStripStatusLabel5.Text = "120 MB";
-            this.toolStripStatusLabel5.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.toolStripStatusLabel5.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // DockPanel
             // 
             this.DockPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(63)))), ((int)(((byte)(65)))));
-            this.DockPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.DockPanel.Dock = Majorsilence.Forms.DockStyle.Fill;
             this.DockPanel.Location = new System.Drawing.Point(0, 54);
             this.DockPanel.Name = "DockPanel";
             this.DockPanel.Size = new System.Drawing.Size(944, 564);
@@ -341,7 +341,7 @@ namespace Example
             // 
             // darkSeparator1
             // 
-            this.darkSeparator1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.darkSeparator1.Dock = Majorsilence.Forms.DockStyle.Top;
             this.darkSeparator1.Location = new System.Drawing.Point(0, 24);
             this.darkSeparator1.Name = "darkSeparator1";
             this.darkSeparator1.Size = new System.Drawing.Size(944, 2);
@@ -351,19 +351,19 @@ namespace Example
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(944, 642);
             this.Controls.Add(this.DockPanel);
             this.Controls.Add(this.stripMain);
             this.Controls.Add(this.toolMain);
             this.Controls.Add(this.darkSeparator1);
             this.Controls.Add(this.mnuMain);
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Icon = ((Majorsilence.Forms.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MainMenuStrip = this.mnuMain;
             this.MinimumSize = new System.Drawing.Size(640, 480);
             this.Name = "MainForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
             this.Text = "Dark UI - Example";
             this.mnuMain.ResumeLayout(false);
             this.mnuMain.PerformLayout();
@@ -381,32 +381,32 @@ namespace Example
         private DarkMenuStrip mnuMain;
         private DarkToolStrip toolMain;
         private DarkStatusStrip stripMain;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel6;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel5;
-        private System.Windows.Forms.ToolStripMenuItem mnuFile;
-        private System.Windows.Forms.ToolStripMenuItem mnuView;
-        private System.Windows.Forms.ToolStripMenuItem mnuDialog;
-        private System.Windows.Forms.ToolStripMenuItem mnuClose;
-        private System.Windows.Forms.ToolStripMenuItem mnuTools;
-        private System.Windows.Forms.ToolStripMenuItem mnuWindow;
-        private System.Windows.Forms.ToolStripMenuItem mnuHelp;
-        private System.Windows.Forms.ToolStripMenuItem mnuAbout;
-        private System.Windows.Forms.ToolStripButton btnNewFile;
-        private System.Windows.Forms.ToolStripMenuItem mnuNewFile;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
+        private Majorsilence.Forms.ToolStripStatusLabel toolStripStatusLabel1;
+        private Majorsilence.Forms.ToolStripStatusLabel toolStripStatusLabel6;
+        private Majorsilence.Forms.ToolStripStatusLabel toolStripStatusLabel5;
+        private Majorsilence.Forms.ToolStripMenuItem mnuFile;
+        private Majorsilence.Forms.ToolStripMenuItem mnuView;
+        private Majorsilence.Forms.ToolStripMenuItem mnuDialog;
+        private Majorsilence.Forms.ToolStripMenuItem mnuClose;
+        private Majorsilence.Forms.ToolStripMenuItem mnuTools;
+        private Majorsilence.Forms.ToolStripMenuItem mnuWindow;
+        private Majorsilence.Forms.ToolStripMenuItem mnuHelp;
+        private Majorsilence.Forms.ToolStripMenuItem mnuAbout;
+        private Majorsilence.Forms.ToolStripButton btnNewFile;
+        private Majorsilence.Forms.ToolStripMenuItem mnuNewFile;
+        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator1;
         private DarkDockPanel DockPanel;
-        private System.Windows.Forms.ToolStripMenuItem mnuProject;
-        private System.Windows.Forms.ToolStripMenuItem mnuProperties;
-        private System.Windows.Forms.ToolStripMenuItem mnuConsole;
-        private System.Windows.Forms.ToolStripMenuItem mnuLayers;
-        private System.Windows.Forms.ToolStripMenuItem mnuHistory;
+        private Majorsilence.Forms.ToolStripMenuItem mnuProject;
+        private Majorsilence.Forms.ToolStripMenuItem mnuProperties;
+        private Majorsilence.Forms.ToolStripMenuItem mnuConsole;
+        private Majorsilence.Forms.ToolStripMenuItem mnuLayers;
+        private Majorsilence.Forms.ToolStripMenuItem mnuHistory;
         private DarkSeparator darkSeparator1;
-        private System.Windows.Forms.ToolStripMenuItem checkableToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem checkableWithIconToolStripMenuItem;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
-        private System.Windows.Forms.ToolStripMenuItem checkedToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem checkedWithIconToolStripMenuItem;
+        private Majorsilence.Forms.ToolStripMenuItem checkableToolStripMenuItem;
+        private Majorsilence.Forms.ToolStripMenuItem checkableWithIconToolStripMenuItem;
+        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator2;
+        private Majorsilence.Forms.ToolStripMenuItem checkedToolStripMenuItem;
+        private Majorsilence.Forms.ToolStripMenuItem checkedWithIconToolStripMenuItem;
     }
 }
 

@@ -1,5 +1,5 @@
-﻿using DarkUI.Forms;
-using System.Windows.Forms;
+using DarkUI.Forms;
+using Majorsilence.Forms;
 
 namespace Example
 {

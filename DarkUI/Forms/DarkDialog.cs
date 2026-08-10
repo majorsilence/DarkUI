@@ -1,7 +1,7 @@
-﻿using DarkUI.Controls;
+using DarkUI.Controls;
 using System.Collections.Generic;
 using System.ComponentModel;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace DarkUI.Forms
 {
