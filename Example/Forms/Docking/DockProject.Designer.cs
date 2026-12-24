@@ -1,4 +1,4 @@
-using DarkUI.Config;
+﻿using DarkUI.Config;
 using DarkUI.Controls;
 using DarkUI.Docking;
 
@@ -38,7 +38,7 @@ namespace Example
             // treeProject
             // 
             this.treeProject.AllowMoveNodes = true;
-            this.treeProject.Dock = Majorsilence.Forms.DockStyle.Fill;
+            this.treeProject.Dock = System.Windows.Forms.DockStyle.Fill;
             this.treeProject.Location = new System.Drawing.Point(0, 25);
             this.treeProject.MaxDragChange = 20;
             this.treeProject.MultiSelect = true;
@@ -51,11 +51,11 @@ namespace Example
             // DockProject
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.treeProject);
             this.DefaultDockArea = DarkUI.Docking.DarkDockArea.Left;
             this.DockText = "Project Explorer";
-            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = global::Example.Icons.application_16x;
             this.Name = "DockProject";
             this.SerializationKey = "DockProject";

@@ -1,7 +1,6 @@
-using DarkUI.Collections;
+﻿using DarkUI.Collections;
 using System;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
 
 namespace DarkUI.Controls
 {

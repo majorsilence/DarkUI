@@ -1,10 +1,10 @@
-using DarkUI.Config;
+﻿using DarkUI.Config;
 using DarkUI.Win32;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace DarkUI.Docking
 {

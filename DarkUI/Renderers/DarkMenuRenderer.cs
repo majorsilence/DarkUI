@@ -1,10 +1,9 @@
-using DarkUI.Config;
+﻿using DarkUI.Config;
 using DarkUI.Controls;
 using DarkUI.Icons;
 using System;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace DarkUI.Renderers
 {

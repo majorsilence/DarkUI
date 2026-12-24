@@ -1,5 +1,5 @@
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms;
+﻿using System.Drawing;
+using System.Windows.Forms;
 
 namespace DarkUI.Controls
 {

@@ -1,13 +1,12 @@
-using DarkUI.Config;
+﻿using DarkUI.Config;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace DarkUI.Controls
 {

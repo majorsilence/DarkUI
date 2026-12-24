@@ -1,6 +1,5 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
 
 namespace DarkUI.Docking
 {

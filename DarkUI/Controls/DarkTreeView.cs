@@ -1,4 +1,4 @@
-using DarkUI.Collections;
+﻿using DarkUI.Collections;
 using DarkUI.Config;
 using DarkUI.Extensions;
 using DarkUI.Forms;
@@ -9,9 +9,8 @@ using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace DarkUI.Controls
 {

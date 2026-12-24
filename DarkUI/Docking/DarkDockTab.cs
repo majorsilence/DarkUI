@@ -1,5 +1,4 @@
-using System.Drawing;
-using Majorsilence.Forms.Drawing;
+﻿using System.Drawing;
 
 namespace DarkUI.Docking
 {

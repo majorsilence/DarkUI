@@ -1,4 +1,4 @@
-using DarkUI.Controls;
+﻿using DarkUI.Controls;
 using DarkUI.Docking;
 
 namespace Example
@@ -36,7 +36,7 @@ namespace Example
             // 
             // lstConsole
             // 
-            this.lstConsole.Dock = Majorsilence.Forms.DockStyle.Fill;
+            this.lstConsole.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lstConsole.Location = new System.Drawing.Point(0, 25);
             this.lstConsole.MultiSelect = true;
             this.lstConsole.Name = "lstConsole";
@@ -47,11 +47,11 @@ namespace Example
             // DockConsole
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.lstConsole);
             this.DefaultDockArea = DarkUI.Docking.DarkDockArea.Bottom;
             this.DockText = "Console";
-            this.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = global::Example.Icons.Console;
             this.Name = "DockConsole";
             this.SerializationKey = "DockConsole";

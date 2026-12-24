@@ -1,8 +1,7 @@
-using DarkUI.Controls;
+﻿using DarkUI.Controls;
 using System.Collections.Generic;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace DarkUI.Docking
 {

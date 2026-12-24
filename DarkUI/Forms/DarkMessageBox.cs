@@ -1,9 +1,8 @@
-using DarkUI.Icons;
+﻿using DarkUI.Icons;
 using System;
 using System.ComponentModel;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace DarkUI.Forms
 {
